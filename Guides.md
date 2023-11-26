@@ -20,25 +20,10 @@ const catalog = await restaurant.catalog();
 
 ```js
 await client.orders.create({
-  restaurantId: restaurant.id,
-  pickUpType: PickUpType.OnSite,
-  items: [
-    new OrderItem()
-      .fromMenu(catalog.getMenu('598'))
-      .addSubItem(catalog.getProduct('622'))
-      .addSubItem(catalog.getProduct('54'), {
-        noIce: false
-      })
-      .addSubItem(catalog.getProduct('759'))
-      .applyPromotion(catalog.getPromotion('8495979608750604949'), client),
-    new OrderItem()
-      .addItem(catalog.getProduct('370'))
-      .applyPromotion(catalog.getPromotion('7732099292143942485'), client),
-    new OrderItem()
-      .addItem(catalog.getProduct('495'), {
-        pickUpLater: true
-      })
-      .applyPromotion(catalog.getPromotion('8117264344847445762'), client)
-  ],
+  restaurantId: restaurant.id, // String in the format "K0000"
+  pickUpType: PickUpType.OnSite, // PickUpType.PickUp | PickUpType.OnSite
+  items: [/* ... */], // Items to order; see next section
 });
 ```
+
+### Order items
