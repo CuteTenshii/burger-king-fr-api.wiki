@@ -16,7 +16,7 @@ const restaurant = await client.restaurant.fetch('K0129');
 const catalog = await restaurant.catalog();
 ```
 
-### Creating the order
+## Creating the order
 
 ```js
 await client.orders.create({
@@ -26,4 +26,4 @@ await client.orders.create({
 });
 ```
 
-### Order items
+## Order items
