@@ -1,5 +1,3 @@
-# Ordering
-
 Burger King has a system that allows you to order it using your browser, with click & collect.
 
 ## Getting the right BK
