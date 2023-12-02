@@ -4,7 +4,7 @@ First you need to fetch kingdom data:
 
 ```js
 new BKClient({
-  fetchAtStartup: ['KINGDOM']
+  fetchOnStartup: ['KINGDOM']
 });
 ```
 
